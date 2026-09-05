@@ -33,7 +33,7 @@ A comprehensive Next.js 14 application for Tamil Nadu Engineering Admissions (TN
 ## Technology Stack
 
 - **Framework**: Next.js 14 with App Router
-- **Styling**: bootstrap CSS
+- **Styling**: Tailwind CSS
 - **Charts**: Chart.js with react-chartjs-2
 - **Drag & Drop**: react-beautiful-dnd
 - **PDF Export**: jsPDF
